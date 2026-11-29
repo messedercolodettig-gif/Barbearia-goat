@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="logo.webp">
 <title>Barber Goat – Agende seu corte</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -16,6 +17,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 Barlow,sys
 .pole{height:12px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,#fff 12px 24px,var(--blue) 24px 36px,#fff 36px 48px)}
 main{max-width:640px;margin:0 auto;padding:1.5rem 1rem 1rem}
 h1{font:700 clamp(2.6rem,12vw,4rem)/.95 "Barlow Condensed",sans-serif;margin:0 0 .5rem;letter-spacing:.01em}
+.logo{display:block;width:min(100%,320px);height:auto;margin:0 auto .75rem;border-radius:14px}
+.lead,.meta{text-align:center}
 .lead{margin:0 0 .25rem;font-size:1.1rem}
 .meta{margin:0 0 1.5rem;color:var(--muted);font-size:.95rem}
 h2{font:600 1.35rem/1.2 "Barlow Condensed",sans-serif;margin:1.75rem 0 .6rem;letter-spacing:.02em}
@@ -47,7 +50,7 @@ input[type=text]:focus-visible,input[type=tel]:focus-visible{outline:3px solid v
 <body>
 <div class="pole" aria-hidden="true"></div>
 <main>
-  <h1>Barber Goat</h1>
+  <h1><img class="logo" src="logo.webp" alt="Barber Goat Barbearia" width="320" height="320"></h1>
   <p class="lead">Escolha o serviço, o dia e o horário.</p>
   <p class="meta">Horários: 8h às 10h e das 17h20 às 19h</p>
 
@@ -76,7 +79,7 @@ input[type=text]:focus-visible,input[type=tel]:focus-visible{outline:3px solid v
 
 <script>
 var WA='5521996170734'; // número da barbearia com DDI+DDD
-var SERVICES=[['Corte',30,10],['Barba',30,7],['Corte + barba',60,15],['Sobrancelha',15,5]];
+var SERVICES=[['Corte',30,10],['Barba',30,10],['Corte + barba',60,20],['Sobrancelha',15,5]];
 var BARBERS=['Gabriel'];
 var sel={s:null,b:0,d:null,t:null};
 var $=function(id){return document.getElementById(id)};
