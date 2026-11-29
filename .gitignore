@@ -16,6 +16,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 Barlow,sys
 .pole{height:12px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,#fff 12px 24px,var(--blue) 24px 36px,#fff 36px 48px)}
 main{max-width:640px;margin:0 auto;padding:1.5rem 1rem 6rem}
 h1{font:700 clamp(2.6rem,12vw,4rem)/.95 "Barlow Condensed",sans-serif;margin:0 0 .5rem;letter-spacing:.01em;text-align:center}
+.logo{display:block;width:min(100%,320px);height:auto;margin:0 auto .75rem;border-radius:14px}
 .lead,.meta{text-align:center}
 .lead{margin:0 0 .25rem;font-size:1.1rem}
 .meta{margin:0 0 1.5rem;color:var(--muted);font-size:.95rem}
@@ -36,17 +37,17 @@ h2{font:600 1.35rem/1.2 "Barlow Condensed",sans-serif;margin:1.75rem 0 .6rem;let
 .field span{font-weight:600}
 input[type=text],input[type=tel]{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem;width:100%}
 input[type=text]:focus-visible,input[type=tel]:focus-visible{outline:3px solid var(--red);outline-offset:1px}
-.note{color:var(--muted);font-size:.9rem;margin:1.5rem 0 1rem}
 #sum{margin:0 0 .75rem;font-size:1rem;font-weight:500;text-align:center}
 #go{display:block;text-align:center;background:var(--red);color:var(--on);text-decoration:none;font:600 1.3rem "Barlow Condensed",sans-serif;letter-spacing:.03em;padding:.9rem 1.1rem;border-radius:6px}
 #go[aria-disabled=true]{opacity:.4;pointer-events:none}
 #go:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.note{color:var(--muted);font-size:.9rem;margin:1.5rem 0 1rem}
 </style>
 </head>
 <body>
 <div class="pole" aria-hidden="true"></div>
 <main>
-  <h1>Barber Goat</h1>
+  <h1><img class="logo" src="images.png" alt="Barber Goat Barbearia" width="320" height="320" onerror="this.replaceWith('Barber Goat')"></h1>
   <p class="lead">Escolha o serviço, o dia e o horário.</p>
   <p class="meta">Horários: 8h às 10h e das 17h20 às 19h</p>
 
