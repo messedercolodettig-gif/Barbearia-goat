@@ -14,7 +14,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 Barlow,system-ui,sans-serif}
 .pole{height:12px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,#fff 12px 24px,var(--blue) 24px 36px,#fff 36px 48px)}
-main{max-width:640px;margin:0 auto;padding:1.5rem 1rem 1rem}
+main{max-width:640px;margin:0 auto;padding:1.5rem 1rem 6rem}
 h1{font:700 clamp(2.6rem,12vw,4rem)/.95 "Barlow Condensed",sans-serif;margin:0 0 .5rem;letter-spacing:.01em;text-align:center}
 .lead,.meta{text-align:center}
 .lead{margin:0 0 .25rem;font-size:1.1rem}
@@ -36,13 +36,11 @@ h2{font:600 1.35rem/1.2 "Barlow Condensed",sans-serif;margin:1.75rem 0 .6rem;let
 .field span{font-weight:600}
 input[type=text],input[type=tel]{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem;width:100%}
 input[type=text]:focus-visible,input[type=tel]:focus-visible{outline:3px solid var(--red);outline-offset:1px}
-.bar{position:sticky;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding:.75rem 1rem calc(.75rem + env(safe-area-inset-bottom,0px))}
-.bar>div{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:1rem;justify-content:space-between}
-#sum{margin:0;font-size:.95rem;color:var(--muted)}
-#go{flex:none;background:var(--red);color:var(--on);text-decoration:none;font:600 1.15rem "Barlow Condensed",sans-serif;letter-spacing:.03em;padding:.75rem 1.1rem;border-radius:6px}
+.note{color:var(--muted);font-size:.9rem;margin:1.5rem 0 1rem}
+#sum{margin:0 0 .75rem;font-size:1rem;font-weight:500;text-align:center}
+#go{display:block;text-align:center;background:var(--red);color:var(--on);text-decoration:none;font:600 1.3rem "Barlow Condensed",sans-serif;letter-spacing:.03em;padding:.9rem 1.1rem;border-radius:6px}
 #go[aria-disabled=true]{opacity:.4;pointer-events:none}
 #go:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.note{color:var(--muted);font-size:.9rem;margin:1.5rem 0 1rem}
 </style>
 </head>
 <body>
@@ -69,11 +67,9 @@ input[type=text]:focus-visible,input[type=tel]:focus-visible{outline:3px solid v
   <label class="field"><span>Telefone</span><input type="tel" id="tel" autocomplete="tel" inputmode="tel"></label>
 
   <p class="note">Ao confirmar, abrimos o WhatsApp da barbearia com o seu pedido. O horário só fica reservado quando respondermos.</p>
-</main>
-<div class="bar"><div>
   <p id="sum">Escolha serviço, dia e horário.</p>
   <a id="go" href="#" aria-disabled="true" target="_blank" rel="noopener">Confirmar no WhatsApp</a>
-</div></div>
+</main>
 
 <script>
 var WA='5521996170734'; // número da barbearia com DDI+DDD
